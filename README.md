@@ -71,6 +71,8 @@ Help Internet freelancers find a good job or part-time job.
 
 🛠 [CuratedLists | 各种自由职业资源清单](https://github.com/prahladyeri/CuratedLists/blob/master/freelancingres.md)
 
+🧰 [Cobalt Studio Tools Hub | 免费无注册的小工具集合（冷邮件、发票、SOW 等）](https://techchenko.github.io/cobaltstudio-products/tools/)
+
 [remote-working-list | 寻求自由职业者的游牧工人的职位委员会和网站列表](https://github.com/georgemandis/remote-working-list) 
 [awesome-freelancer-taiwan | 台湾自由职业者资源,自在工作者在台湾的资源。](https://github.com/freelancer-tw/awesome-freelancer-taiwan)
 
