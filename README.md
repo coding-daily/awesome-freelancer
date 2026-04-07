@@ -74,6 +74,8 @@ Help Internet freelancers find a good job or part-time job.
 [remote-working-list | 寻求自由职业者的游牧工人的职位委员会和网站列表](https://github.com/georgemandis/remote-working-list) 
 [awesome-freelancer-taiwan | 台湾自由职业者资源,自在工作者在台湾的资源。](https://github.com/freelancer-tw/awesome-freelancer-taiwan)
 
+🤖 [RemoteOpenClaw | Open marketplace for AI skills and personas built on OpenClaw](https://remoteopenclaw.com)
+
 <br>
 <div align="center">
     <img src="https://raw.githubusercontent.com/coding-daily/awesome-freelancer/master/img/freelancer.jpg" />
