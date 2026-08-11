@@ -61,6 +61,8 @@ Help Internet freelancers find a good job or part-time job.
 
 💖 [TheRemoteFreelancer | 列出社区策划资源，为软件开发人员，网页设计师等寻找主题远程自由职业者和合同工作](https://github.com/engineerapart/TheRemoteFreelancer)
 
+💬 [QuoteBoundary](https://quoteboundary.evanguy.chatgpt.site/?utm_source=github&utm_medium=awesome_list&utm_campaign=awesome_freelancer&utm_content=related_links) - Free tool for freelancers to scope projects, prepare quotes, and document change requests.
+
 🕸 [chinese-independent-developer | 中国独立开发者项目列表](https://github.com/1c7/chinese-independent-developer)
 
 💻 [remote-working | 收集整理远程工作相关的资料](https://github.com/greatghoul/remote-working)
