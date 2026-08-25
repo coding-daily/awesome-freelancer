@@ -45,6 +45,9 @@ Help Internet freelancers find a good job or part-time job.
 
 </details>
 
+### 自由职业者开票工具 / Freelancer invoicing
+
+- [Toolkit Labs Invoice](https://ytinumoc.github.io/toolkitlabs-invoice/) (free) — [Commercial EUR 249 one-time](https://buy.stripe.com/bJeeVea187TScZwb095Ne0k?client_reference_id=awesome-freelancer-v1) white-label PDFs, 6 templates, CSV batch CLI, no account
 
 ![](https://raw.githubusercontent.com/ckjbug/xiaokui/master/split.png)
 
