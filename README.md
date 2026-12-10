@@ -33,7 +33,8 @@ Help Internet freelancers find a good job or part-time job.
   
   <summary><b>相关链接</b></summary>
  
-- [remote-weekly | 已停更](https://github.com/greatghoul/remote-weekly) 
+- [remote-weekly | 已停更](https://github.com/greatghoul/remote-weekly)
+- [CareerBoom](https://careerboom.ai) - AI career agent：搜索职位、定制 ATS 简历和求职信，并在你确认后投递。 
 - [本周末如何获得远程工作（终极指南）](https://www.ryrob.com/remote-job/)
 - [世界顶级开源软件工程师，他们如何谋利？](https://www.zhihu.com/question/27858574)
 - [国内目前独立开发者收入如何？可以养活自己以及家人吗？](https://www.zhihu.com/question/25050446)
